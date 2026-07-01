@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Asif Ali — Freelance Web Developer & Digital Solutions Specialist. Building modern websites, APIs, branding, AI solutions and multimedia for businesses worldwide." />
+  <meta name="keywords"
+    content="web developer, freelance, Next.js, React, API integration, branding, AI content, multimedia, Pakistan" />
+  <meta name="author" content="Asif Ali" />
+  <meta property="og:title" content="Asif Ali — Freelance Web Developer & Digital Solutions Specialist" />
+  <meta property="og:description" content="Building modern websites & digital solutions that grow businesses." />
+  <meta property="og:type" content="website" />
+  <title>Asif Ali — Freelance Web Developer & Digital Solutions Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">AA</span>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text">Asif<span class="accent">Ali</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-hire" onclick="window.location.href='#contact'">Hire Me</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" data-aos="fade-down">
+          <span class="badge-dot"></span>
+          Available for Freelance Projects
+        </div>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+          Building Modern<br />
+          <span class="gradient-text">Websites & Digital</span><br />
+          Solutions That <span class="accent-highlight">Grow Businesses</span>
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+          I help startups, agencies, and businesses worldwide create responsive websites,
+          integrate APIs, build automation solutions, design professional branding,
+          and produce engaging digital content.
+        </p>
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+          <a href="#projects" class="btn-primary">
+            <span>View My Portfolio</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn-hire-hero">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg>
+            <span>Hire Me</span>
+          </a>
+          <a href="mailto:libra.mallah@gmail.com" class="btn-secondary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>Contact Me</span>
+          </a>
+        </div>
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+          <div class="stat-item">
+            <span class="stat-number counter" data-target="5">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Int'l Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number counter" data-target="50">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number counter" data-target="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+        <div class="profile-wrapper">
+          <div class="profile-ring ring-outer"></div>
+          <div class="profile-ring ring-middle"></div>
+          <div class="profile-img-wrapper">
+            <img src="asf.png" alt="Asif Ali - Web Developer" class="profile-img" />
+          </div>
+          <div class="floating-card card-1">
+            <div class="card-icon">🚀</div>
+            <div>
+              <div class="card-title">Website Live!</div>
+              <div class="card-sub">leasecartfze.com</div>
+            </div>
+          </div>
+          <div class="floating-card card-2">
+            <div class="card-icon">⚡</div>
+            <div>
+              <div class="card-title">API Integrated</div>
+              <div class="card-sub">100% Uptime</div>
+            </div>
+          </div>
+          <div class="floating-card card-3">
+            <div class="card-icon">✅</div>
+            <div>
+              <div class="card-title">Project Done</div>
+              <div class="card-sub">On-time delivery</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Asif Ali</span></h2>
+        <p class="section-subtitle">Freelance Web Developer & Digital Solutions Specialist</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col" data-aos="fade-right">
+          <div class="about-img-wrapper">
+            <img src="asf.png" alt="Asif Ali" class="about-img" />
+            <div class="about-badge">
+              <span class="badge-number">3+</span>
+              <span class="badge-text">Years of<br>Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content-col" data-aos="fade-left">
+          <p class="about-text">
+            I am a <strong>freelance Web Developer</strong> and <strong>Digital Solutions Specialist</strong> with
+            experience delivering projects for both international and local clients. I specialize in building responsive
+            websites, API integrations, automation, branding, AI-powered content creation, and multimedia production.
+          </p>
+          <p class="about-text">
+            My focus is creating <strong>fast, scalable, user-friendly digital solutions</strong> that help businesses
+            establish a strong online presence and achieve measurable growth.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🌍</div>
+              <div>
+                <strong>International Reach</strong>
+                <span>Clients across UAE, UK & more</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">⚡</div>
+              <div>
+                <strong>Fast Delivery</strong>
+                <span>On-time, every time</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">💡</div>
+              <div>
+                <strong>Full-Stack Vision</strong>
+                <span>From design to deployment</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🤝</div>
+              <div>
+                <strong>Client-First</strong>
+                <span>Long-term partnerships</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-cta">
+            <a href="mailto:libra.mallah@gmail.com" class="btn-primary">
+              <span>Let's Work Together</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="tel:+923352258125" class="btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              Call Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">A comprehensive skill set across development, design, and media</p>
+      </div>
+      <div class="skills-grid">
+        <!-- Web Development -->
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="skill-card-icon">💻</div>
+          <h3 class="skill-card-title">Web Development</h3>
+          <ul class="skill-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Next.js / React</li>
+            <li>Node.js</li>
+            <li>Responsive Design</li>
+            <li>Landing Pages</li>
+            <li>Business Websites</li>
+            <li>Portfolio Websites</li>
+            <li>UI/UX Implementation</li>
+          </ul>
+        </div>
+        <!-- API Integration -->
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-card-icon">🔌</div>
+          <h3 class="skill-card-title">API Integration</h3>
+          <ul class="skill-list">
+            <li>REST API Integration</li>
+            <li>Third-party Services</li>
+            <li>Payment Gateway</li>
+            <li>Data Automation</li>
+            <li>JSON Handling</li>
+          </ul>
+        </div>
+        <!-- Creative Services -->
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-card-icon">🎨</div>
+          <h3 class="skill-card-title">Creative Services</h3>
+          <ul class="skill-list">
+            <li>Logo Design</li>
+            <li>Brand Identity</li>
+            <li>Social Media Graphics</li>
+            <li>Prompt Engineering</li>
+            <li>AI Content Creation</li>
+            <li>Story Writing</li>
+            <li>Script Writing</li>
+          </ul>
+        </div>
+        <!-- Multimedia -->
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-card-icon">🎬</div>
+          <h3 class="skill-card-title">Multimedia Services</h3>
+          <ul class="skill-list">
+            <li>Fully Animated Videos</li>
+            <li>Motion Graphics</li>
+            <li>Voice Over Services</li>
+            <li>Promotional Videos</li>
+            <li>Educational Videos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="services section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">End-to-end digital solutions tailored to your business needs</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon">🌐</div>
+          <h3>Website Development</h3>
+          <p>Custom, high-performance websites built with modern technologies for maximum impact.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="service-icon">📱</div>
+          <h3>Responsive Web Design</h3>
+          <p>Pixel-perfect, mobile-first designs that look stunning on every screen size.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">🔗</div>
+          <h3>API Integration</h3>
+          <p>Seamless integration of third-party services, payment gateways, and REST APIs.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="service-icon">🚀</div>
+          <h3>Landing Page Development</h3>
+          <p>High-converting landing pages engineered to capture leads and drive sales.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon">🏢</div>
+          <h3>Business Website Development</h3>
+          <p>Professional corporate websites that establish authority and build trust.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="service-icon">💼</div>
+          <h3>Portfolio Website Development</h3>
+          <p>Stunning portfolio sites that showcase your work and attract premium clients.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon">🔧</div>
+          <h3>Website Maintenance</h3>
+          <p>Ongoing support, updates, and optimization to keep your site running perfectly.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="service-icon">✏️</div>
+          <h3>Logo Designing</h3>
+          <p>Memorable, versatile logos that communicate your brand's unique identity.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon">🎯</div>
+          <h3>Brand Identity</h3>
+          <p>Complete visual brand systems — colors, typography, guidelines, and assets.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="450">
+          <div class="service-icon">🤖</div>
+          <h3>Prompt Engineering</h3>
+          <p>Expert AI prompting strategies to generate high-quality, on-brand content at scale.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-icon">✨</div>
+          <h3>AI Content Creation</h3>
+          <p>Leveraging AI tools to produce compelling copy, visuals, and multimedia content.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="550">
+          <div class="service-icon">📖</div>
+          <h3>Story Making</h3>
+          <p>Creative storytelling for brands, social media campaigns, and content marketing.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-icon">🎥</div>
+          <h3>Animated Video Production</h3>
+          <p>Professionally animated explainer, promotional, and educational videos.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="650">
+          <div class="service-icon">🎙️</div>
+          <h3>Voice Over Services</h3>
+          <p>Clear, professional voice-over recordings for videos, ads, and presentations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real projects. Real results. For real businesses worldwide.</p>
+      </div>
+      <div class="projects-tabs" data-aos="fade-up">
+        <button class="tab-btn active" data-tab="international">🌍 International Clients</button>
+        <button class="tab-btn" data-tab="local">🇵🇰 Local Clients</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- International -->
+        <div class="project-card" data-category="international" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-img-wrapper">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #7c3aed, #4f46e5);">
+              <span class="project-emoji">🚗</span>
+              <span class="project-placeholder-text">Leasecart FZE</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://www.leasecartfze.com/" target="_blank" rel="noopener" class="project-visit-btn">
+                Visit Website
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">E-commerce</div>
+            <h3 class="project-name">Leasecart FZE</h3>
+            <p class="project-desc">E-commerce platform with professional UI, responsive design, and seamless user
+              experience for an international vehicle leasing company.</p>
+            <div class="project-tags">
+              <span>Web Development</span>
+              <span>Responsive Design</span>
+              <span>Professional UI</span>
+            </div>
+            <a href="https://www.leasecartfze.com/" target="_blank" rel="noopener" class="btn-project">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="international" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-wrapper">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #059669, #0891b2);">
+              <span class="project-emoji">💡</span>
+              <span class="project-placeholder-text">EMERGE SOLUTIONS</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://www.emergesolutions.io/" target="_blank" rel="noopener" class="project-visit-btn">
+                Visit Website
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Technology Solutions</div>
+            <h3 class="project-name">EMERGE SOLUTIONS</h3>
+            <p class="project-desc">Modern business website for a technology solutions company featuring a clean
+              interface, responsive development, and a modern UI.</p>
+            <div class="project-tags">
+              <span>Business Website</span>
+              <span>Modern UI</span>
+              <span>Responsive</span>
+            </div>
+            <a href="https://www.emergesolutions.io/" target="_blank" rel="noopener" class="btn-project">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="international" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-wrapper">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #b45309, #c2410c);">
+              <span class="project-emoji">⚡</span>
+              <span class="project-placeholder-text">ZedTech Solution</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://www.zedtechsolution.com/" target="_blank" rel="noopener" class="project-visit-btn">
+                Visit Website
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Technology Company</div>
+            <h3 class="project-name">ZedTech Solution</h3>
+            <p class="project-desc">Professional technology company website with a polished layout, responsive design,
+              and a compelling online presence for an international tech brand.</p>
+            <div class="project-tags">
+              <span>Web Development</span>
+              <span>Responsive</span>
+              <span>Professional</span>
+            </div>
+            <a href="https://www.zedtechsolution.com/" target="_blank" rel="noopener" class="btn-project">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Local -->
+        <div class="project-card" data-category="local" data-aos="fade-up" data-aos-delay="0" style="display:none;">
+          <div class="project-img-wrapper">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #7c3aed, #db2777);">
+              <span class="project-emoji">🏬</span>
+              <span class="project-placeholder-text">SAMSZ</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://samsz-new.vercel.app/" target="_blank" rel="noopener" class="project-visit-btn">
+                Visit Website
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Business Website</div>
+            <h3 class="project-name">SAMSZ</h3>
+            <p class="project-desc">A modern, responsive business website with clean UI design and a strong online
+              presence for a local business client.</p>
+            <div class="project-tags">
+              <span>Web Development</span>
+              <span>Responsive UI</span>
+              <span>Modern Design</span>
+            </div>
+            <a href="https://samsz-new.vercel.app/" target="_blank" rel="noopener" class="btn-project">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="local" data-aos="fade-up" data-aos-delay="100" style="display:none;">
+          <div class="project-img-wrapper">
+            <div class="project-placeholder" style="background: linear-gradient(135deg, #047857, #065f46);">
+              <span class="project-emoji">🏠</span>
+              <span class="project-placeholder-text">AD Properties</span>
+            </div>
+            <div class="project-overlay">
+              <a href="https://www.adpropertiess.com/" target="_blank" rel="noopener" class="project-visit-btn">
+                Visit Website
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-category">Real Estate Website</div>
+            <h3 class="project-name">AD Properties</h3>
+            <p class="project-desc">A fully responsive real estate website with property showcase, business design, and
+              an engaging user experience for a local property company.</p>
+            <div class="project-tags">
+              <span>Responsive Website</span>
+              <span>Business Design</span>
+              <span>Property Showcase</span>
+            </div>
+            <a href="https://www.adpropertiess.com/" target="_blank" rel="noopener" class="btn-project">
+              Live Website
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE ME ========== -->
+  <section id="why" class="why section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Edge</span>
+        <h2 class="section-title">Why Choose <span class="gradient-text">Me?</span></h2>
+        <p class="section-subtitle">What sets my work apart from the rest</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="0">
+          <div class="why-icon">🧹</div>
+          <h3>Clean & Maintainable Code</h3>
+          <p>Well-structured, documented code that's easy to scale and hand off.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="50">
+          <div class="why-icon">📱</div>
+          <h3>Mobile Responsive Design</h3>
+          <p>Flawless experience across all screen sizes — phones, tablets, desktops.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="why-icon">🔍</div>
+          <h3>SEO-Friendly Structure</h3>
+          <p>Built for search visibility — semantic HTML, metadata, and performance.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="150">
+          <div class="why-icon">⚡</div>
+          <h3>Fast Loading Speed</h3>
+          <p>Optimized assets, lazy loading, and efficient code for sub-second loads.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="why-icon">🎨</div>
+          <h3>Modern UI/UX</h3>
+          <p>Elegant, premium designs that convert visitors into paying customers.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="250">
+          <div class="why-icon">🔌</div>
+          <h3>API Integration Expertise</h3>
+          <p>Seamless integration with payment, data, and third-party service APIs.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="why-icon">🤖</div>
+          <h3>AI Solutions</h3>
+          <p>Leveraging AI for content, automation, and intelligent user experiences.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="350">
+          <div class="why-icon">💬</div>
+          <h3>Professional Communication</h3>
+          <p>Clear, timely updates throughout the entire project lifecycle.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="why-icon">⏰</div>
+          <h3>On-Time Delivery</h3>
+          <p>Deadlines are commitments. Your project ships when promised.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="450">
+          <div class="why-icon">😊</div>
+          <h3>Client Satisfaction</h3>
+          <p>Revisions until you're 100% happy — no compromises on quality.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="500">
+          <div class="why-icon">🔄</div>
+          <h3>Long-Term Support</h3>
+          <p>Post-launch maintenance and feature updates to grow with your business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section id="process" class="process section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">How I Work</span>
+        <h2 class="section-title">Development <span class="gradient-text">Process</span></h2>
+        <p class="section-subtitle">A proven, transparent workflow from idea to launch</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step" data-aos="fade-right" data-aos-delay="0">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <div class="step-icon">💬</div>
+            <h3>Project Discussion</h3>
+            <p>Understanding your goals, target audience, and vision through a detailed discovery session.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-left" data-aos-delay="100">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <div class="step-icon">📋</div>
+            <h3>Requirement Analysis</h3>
+            <p>Defining scope, features, tech stack, timeline, and deliverables for a clear roadmap.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-right" data-aos-delay="200">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <div class="step-icon">🎨</div>
+            <h3>UI Planning</h3>
+            <p>Wireframing and designing the user interface with a focus on aesthetics and usability.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-left" data-aos-delay="300">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <div class="step-icon">💻</div>
+            <h3>Development</h3>
+            <p>Building with clean, scalable code using modern frameworks and best practices.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-right" data-aos-delay="400">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <div class="step-icon">🧪</div>
+            <h3>Testing</h3>
+            <p>Rigorous cross-browser, cross-device, and performance testing before delivery.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-left" data-aos-delay="500">
+          <div class="step-number">06</div>
+          <div class="step-content">
+            <div class="step-icon">🔍</div>
+            <h3>Client Review</h3>
+            <p>Presenting the work for your feedback and incorporating all necessary revisions.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-right" data-aos-delay="600">
+          <div class="step-number">07</div>
+          <div class="step-content">
+            <div class="step-icon">🚀</div>
+            <h3>Deployment</h3>
+            <p>Launching your project to the live environment with optimized configuration.</p>
+          </div>
+        </div>
+        <div class="process-step" data-aos="fade-left" data-aos-delay="700">
+          <div class="step-number">08</div>
+          <div class="step-content">
+            <div class="step-icon">🔄</div>
+            <h3>Ongoing Support</h3>
+            <p>Continued maintenance, updates, and enhancements to ensure long-term success.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TECHNOLOGIES ========== -->
+  <section id="technologies" class="technologies section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Toolkit</span>
+        <h2 class="section-title">Technologies <span class="gradient-text">I Use</span></h2>
+        <p class="section-subtitle">A modern, battle-tested tech stack for premium digital solutions</p>
+      </div>
+      <div class="tech-ticker-wrapper" data-aos="fade-up">
+        <div class="tech-ticker">
+          <div class="tech-ticker-inner" id="techTicker">
+            <div class="tech-item"><span class="tech-icon">🌐</span><span>HTML5</span></div>
+            <div class="tech-item"><span class="tech-icon">🎨</span><span>CSS3</span></div>
+            <div class="tech-item"><span class="tech-icon">⚡</span><span>JavaScript</span></div>
+            <div class="tech-item"><span class="tech-icon">⚛️</span><span>Next.js</span></div>
+            <div class="tech-item"><span class="tech-icon">🟢</span><span>Node.js</span></div>
+            <div class="tech-item"><span class="tech-icon">🅱️</span><span>Bootstrap</span></div>
+            <div class="tech-item"><span class="tech-icon">💨</span><span>Tailwind CSS</span></div>
+            <div class="tech-item"><span class="tech-icon">🐙</span><span>Git</span></div>
+            <div class="tech-item"><span class="tech-icon">🐱</span><span>GitHub</span></div>
+            <div class="tech-item"><span class="tech-icon">🔗</span><span>REST APIs</span></div>
+            <div class="tech-item"><span class="tech-icon">📄</span><span>JSON</span></div>
+            <div class="tech-item"><span class="tech-icon">🖥️</span><span>VS Code</span></div>
+            <div class="tech-item"><span class="tech-icon">🎭</span><span>Figma</span></div>
+            <!-- Duplicate for seamless loop -->
+            <div class="tech-item"><span class="tech-icon">🌐</span><span>HTML5</span></div>
+            <div class="tech-item"><span class="tech-icon">🎨</span><span>CSS3</span></div>
+            <div class="tech-item"><span class="tech-icon">⚡</span><span>JavaScript</span></div>
+            <div class="tech-item"><span class="tech-icon">⚛️</span><span>Next.js</span></div>
+            <div class="tech-item"><span class="tech-icon">🟢</span><span>Node.js</span></div>
+            <div class="tech-item"><span class="tech-icon">🅱️</span><span>Bootstrap</span></div>
+            <div class="tech-item"><span class="tech-icon">💨</span><span>Tailwind CSS</span></div>
+            <div class="tech-item"><span class="tech-icon">🐙</span><span>Git</span></div>
+            <div class="tech-item"><span class="tech-icon">🐱</span><span>GitHub</span></div>
+            <div class="tech-item"><span class="tech-icon">🔗</span><span>REST APIs</span></div>
+            <div class="tech-item"><span class="tech-icon">📄</span><span>JSON</span></div>
+            <div class="tech-item"><span class="tech-icon">🖥️</span><span>VS Code</span></div>
+            <div class="tech-item"><span class="tech-icon">🎭</span><span>Figma</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATISTICS ========== -->
+  <section id="stats" class="stats section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
+          <div class="stat-card-number"><span class="counter" data-target="3">0</span><span>+</span></div>
+          <div class="stat-card-label">International Projects</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-card-number"><span class="counter" data-target="2">0</span><span>+</span></div>
+          <div class="stat-card-label">Local Projects</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-card-number"><span class="counter" data-target="50">0</span><span>+</span></div>
+          <div class="stat-card-label">Happy Clients</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-card-number"><span class="counter" data-target="30">0</span><span>+</span></div>
+          <div class="stat-card-label">Websites Delivered</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="stat-card-number"><span class="counter" data-target="15">0</span><span>+</span></div>
+          <div class="stat-card-label">APIs Integrated</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="500">
+          <div class="stat-card-number"><span class="counter" data-target="3">0</span><span>+</span></div>
+          <div class="stat-card-label">Years of Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Client Love</span>
+        <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+        <p class="section-subtitle">Real feedback from real clients across the globe</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Asif delivered an exceptional website for our vehicle leasing business. The
+            design is modern, responsive, and exactly what we envisioned. Truly professional work!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <div class="author-name">James R.</div>
+              <div class="author-role">CEO, Leasecart FZE — UAE</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Working with Asif was seamless. He understood our brand vision perfectly and
+            delivered a stunning website ahead of schedule. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <div class="author-name">Sarah M.</div>
+              <div class="author-role">Director, EMERGE SOLUTIONS</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Asif is one of the most reliable freelancers I've worked with. Clean code, great
+            communication, and a genuinely impressive eye for design. Will definitely hire again."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <div class="author-name">Ahmed K.</div>
+              <div class="author-role">Founder, AD Properties — Pakistan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Build Your <span class="gradient-text">Next Project</span></h2>
+        <p class="section-subtitle">Ready to start? Fill in the form or reach out directly — I'd love to hear about your
+          project.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:libra.mallah@gmail.com" class="contact-value">libra.mallah@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-label">Phone / WhatsApp</div>
+              <a href="tel:+923352258125" class="contact-value">+92-335-2258125</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🌍</div>
+            <div>
+              <div class="contact-label">Availability</div>
+              <span class="contact-value">Worldwide — 24/7 Remote</span>
+            </div>
+          </div>
+          <div class="contact-social">
+            <h4>Connect on Social</h4>
+            <div class="social-links">
+              <a href="mailto:libra.mallah@gmail.com" class="social-link" aria-label="Email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </a>
+              <a href="https://wa.me/923352258125" target="_blank" rel="noopener" class="social-link"
+                aria-label="WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+                </svg>
+              </a>
+              <a href="https://github.com/" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-link"
+                aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/xanwokgy" method="POST"
+          data-aos="fade-left" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Your Company (optional)" />
+            </div>
+            <div class="form-group">
+              <label for="projectType">Project Type *</label>
+              <select id="projectType" name="projectType" required>
+                <option value="" disabled selected>Select Project Type</option>
+                <option>Website Development</option>
+                <option>Landing Page</option>
+                <option>API Integration</option>
+                <option>Brand Identity / Logo</option>
+                <option>Animated Video</option>
+                <option>AI Content Creation</option>
+                <option>Voice Over</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="budget">Budget Range</label>
+            <select id="budget" name="budget">
+              <option value="" disabled selected>Select Budget Range</option>
+              <option>Under $500</option>
+              <option>$500 – $1,000</option>
+              <option>$1,000 – $3,000</option>
+              <option>$3,000 – $5,000</option>
+              <option>$5,000+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details *</label>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Tell me about your project, goals, and timeline..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="submit-text">Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <span>✅</span>
+            <span>Thank you! Your message has been submitted successfully. We'll get back to you as soon as
+              possible.</span>
+          </div>
+          <div class="form-error" id="formError" style="display:none;">
+            <span>⚠️</span>
+            <span class="error-msg-text">Something went wrong. Please try again or email us directly at
+              libra.mallah@gmail.com</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo">Asif<span class="accent">Ali</span></a>
+            <p>Building modern digital experiences through web development, automation, branding, AI solutions, and
+              creative media.</p>
+            <div class="footer-social">
+              <a href="mailto:libra.mallah@gmail.com" aria-label="Email">📧</a>
+              <a href="https://wa.me/923352258125" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+              <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Me</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Portfolio</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Website Development</a></li>
+              <li><a href="#services">API Integration</a></li>
+              <li><a href="#services">Landing Pages</a></li>
+              <li><a href="#services">Logo Designing</a></li>
+              <li><a href="#services">AI Content Creation</a></li>
+              <li><a href="#services">Animated Videos</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:libra.mallah@gmail.com">📧 libra.mallah@gmail.com</a></li>
+              <li><a href="tel:+923352258125">📞 +92-335-2258125</a></li>
+              <li><a href="https://wa.me/923352258125" target="_blank">💬 WhatsApp</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Asif Ali. All rights reserved. Built with ❤️ and clean code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
